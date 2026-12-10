@@ -1,37 +1,37 @@
 # Rekordbeats
 
-**by Beatlink Colombia** — a free app for DJs.
+**por Beatlink Colombia**: una app gratis para DJs.
 
-Prepare your USB for the **Pioneer CDJ-2000NXS2 / CDJ-3000** and make it work in **Serato** and **VirtualDJ** too, all from one library.
+Prepara tu USB para la **Pioneer CDJ-2000NXS2 / CDJ-3000** y haz que funcione también en **Serato** y **VirtualDJ**, todo desde una sola biblioteca.
 
-## Download
+## Descargar
 
-| System | Installer |
+| Sistema | Instalador |
 |---|---|
-| **Mac** (Apple Silicon and Intel, macOS 11 or later) | [Rekordbeats-Mac.dmg](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Mac.dmg) |
-| **Windows 11** (64-bit) | [Rekordbeats-Windows-11-64bits.exe](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Windows-11-64bits.exe) |
+| **Mac** (Apple Silicon e Intel, macOS 11 o más nuevo) | [Rekordbeats-Mac.dmg](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Mac.dmg) |
+| **Windows 11** (64 bits) | [Rekordbeats-Windows-11-64bits.exe](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Windows-11-64bits.exe) |
 
-Previous versions and the changes in each one are under [Releases](https://github.com/beatlinksocial-col/rekordbeats/releases).
+Las versiones anteriores y lo que cambió en cada una están en [Releases](https://github.com/beatlinksocial-col/rekordbeats/releases).
 
-## Updates
+## Actualizaciones
 
-You only install it once. When a new version comes out, Rekordbeats lets you know when it opens, and with one click it downloads, installs and restarts itself. Every update is signed by Beatlink, so the app refuses any file that isn't official. Your playlists and your music are never touched.
+Solo la instalas una vez. Cuando sale una versión nueva, Rekordbeats te avisa al abrirla y con un clic se descarga, se instala y se reinicia sola. Cada actualización va firmada por Beatlink: la app rechaza cualquier archivo que no sea oficial. Tus playlists y tu música no se tocan.
 
-## What it does
+## Qué hace
 
-- Organizes your playlists and folders and writes them to the USB the way the CDJ-2000NXS2 reads them.
-- Adapts the same USB for Serato and VirtualDJ, so the lists load without missing files.
-- **Auto Relocate**: if you moved your music to an external drive, right-click the playlist → Auto Relocate, pick the drive, and it relinks everything without losing lists or cues.
-- Analyzes BPM, beat grid and key.
-- Never modifies your audio files.
+- Organiza tus playlists y carpetas y las escribe en la USB como las lee la CDJ-2000NXS2.
+- Adapta la misma USB para Serato y VirtualDJ, para que las listas carguen sin archivos perdidos.
+- **Auto Relocate**: si moviste tu música a un disco externo, clic derecho en la playlist → Auto Relocate, eliges el disco y vuelve a enlazar todo sin perder listas ni cues.
+- Analiza BPM, rejilla de beats y tonalidad.
+- Nunca modifica tus archivos de audio.
 
-## First launch
+## Al abrirla por primera vez
 
-- **Mac**: open the `.dmg` and drag Rekordbeats into Applications. If macOS says it can't verify the developer, right-click the app → **Open** → **Open**.
-- **Windows**: if you see «Windows protected your PC», click **More info → Run anyway**.
+- **Mac**: abre el `.dmg` y arrastra Rekordbeats a Aplicaciones. Si macOS dice que no puede verificar al desarrollador: clic derecho en la app → **Abrir** → **Abrir**.
+- **Windows**: si aparece «Windows protegió su PC», pulsa **Más información → Ejecutar de todas formas**.
 
-## Credits
+## Créditos
 
-Rekordbeats is based on [rbxport](https://github.com/chrisle/rbxport) by Chris Le, licensed under GPL-2.0-or-later.
+Rekordbeats se basa en [rbxport](https://github.com/chrisle/rbxport) de Chris Le, con licencia GPL-2.0-or-later.
 
-Safe software, no ads or viruses: a tool to help DJs in their day-to-day.
+Software seguro, sin publicidad ni virus: una herramienta para ayudar a los DJs en su día a día.
