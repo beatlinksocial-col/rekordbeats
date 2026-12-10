@@ -2,7 +2,7 @@
 
 **por Beatlink Colombia**: una app gratis para DJs.
 
-Prepara tu USB para la **Pioneer CDJ-2000NXS2 / CDJ-3000** y haz que funcione también en **Serato** y **VirtualDJ**, todo desde una sola biblioteca.
+Una sola USB para **Pioneer CDJ-2000NXS2 / CDJ-3000**, **Serato**, **VirtualDJ** y **Traktor**. Organizas tu música y tus playlists en un solo lugar y Rekordbeats prepara la USB para todos, sin copiar de más ni cambiar tus canciones.
 
 ## Descargar
 
@@ -13,17 +13,33 @@ Prepara tu USB para la **Pioneer CDJ-2000NXS2 / CDJ-3000** y haz que funcione ta
 
 Las versiones anteriores y lo que cambió en cada una están en [Releases](https://github.com/beatlinksocial-col/rekordbeats/releases).
 
-## Actualizaciones
-
-Solo la instalas una vez. Cuando sale una versión nueva, Rekordbeats te avisa al abrirla y con un clic se descarga, se instala y se reinicia sola. Cada actualización va firmada por Beatlink: la app rechaza cualquier archivo que no sea oficial. Tus playlists y tu música no se tocan.
-
 ## Qué hace
 
-- Organiza tus playlists y carpetas y las escribe en la USB como las lee la CDJ-2000NXS2.
-- Adapta la misma USB para Serato y VirtualDJ, para que las listas carguen sin archivos perdidos.
-- **Auto Relocate**: si moviste tu música a un disco externo, clic derecho en la playlist → Auto Relocate, eliges el disco y vuelve a enlazar todo sin perder listas ni cues.
+### Una USB para todos los programas
+- Escribe tus playlists y carpetas en la USB como las lee la **CDJ-2000NXS2** (y la CDJ-3000).
+- **Adaptar a Serato, VirtualDJ y Traktor**: conecta la USB → *Devices* → tu USB → pestaña *General* → «Adaptar a Serato, VirtualDJ y Traktor». Las mismas listas, carpetas y orden aparecen en los tres programas, sin archivos perdidos. Después se mantiene al día sola cada vez que exportas.
+- **En Traktor**: clic derecho en *Playlists* → *Import Playlist* → carpeta `Traktor` de la USB → el archivo con el nombre de tu USB (todas las listas) o la carpeta `Listas` (una por una).
+
+### Exportar sin pesar de más
+- Si una playlist o sus canciones ya están en la USB, Rekordbeats te avisa y la arma con las que ya tiene: no las vuelve a copiar ni ocupa más espacio.
+
+### ¿Una canción no suena en la CDJ?
+- Clic derecho en la playlist → **Revisar compatibilidad con CDJ-2000NXS2**: te dice qué canción falla y por qué (formato, bits, frecuencia o canales).
+- Con **Máxima compatibilidad con CDJ** activada, la convierte en la USB sin tocar tu archivo original.
+- **Reparar USB** vuelve a copiar las canciones que quedaron a medias, por ejemplo si se sacó la USB sin expulsarla.
+
+### Tu música en un disco externo
+- **Auto Relocate**: si moviste tu música a otro disco, clic derecho en la playlist → Auto Relocate, eliges el disco y vuelve a enlazar todo sin perder listas ni cues. Respeta duplicados y nombres con tildes.
+- **File → Import Folder as Playlists**: eliges una carpeta (por ejemplo 2024) y cada subcarpeta se vuelve una playlist.
+
+### Biblioteca
 - Analiza BPM, rejilla de beats y tonalidad.
-- Nunca modifica tus archivos de audio.
+- Encuentra archivos duplicados y los une sin perder nada (se puede deshacer).
+- **Nunca modifica tus archivos de audio.**
+
+## Actualizaciones
+
+Solo la instalas una vez. Rekordbeats revisa si hay una versión nueva al abrirla y cada 6 horas mientras la tengas abierta; te avisa y, con un clic en «Actualizar ahora», se descarga, se instala y se reinicia sola. Cada actualización va firmada por Beatlink: la app rechaza cualquier archivo que no sea oficial. Tus playlists y tu música no se tocan.
 
 ## Al abrirla por primera vez
 
