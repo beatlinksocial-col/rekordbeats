@@ -1,6 +1,8 @@
-# Rekordbeats
+<p align="center"><img src="logo.png" alt="Logo de Rekordbeats" width="128" height="128"></p>
 
-**por Beatlink Colombia**: una app gratis para DJs.
+<h1 align="center">Rekordbeats</h1>
+
+<p align="center"><b>por Beatlink Colombia</b>: una app gratis para DJs.</p>
 
 Una sola USB para tus equipos Pioneer DJ y para tu computador con **Serato**, **VirtualDJ** o **Traktor**. Organizas tu música y tus playlists en un solo lugar y Rekordbeats prepara la USB para todos, sin copiar de más ni cambiar tus canciones.
 
