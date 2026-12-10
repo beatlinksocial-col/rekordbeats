@@ -2,7 +2,21 @@
 
 **por Beatlink Colombia**: una app gratis para DJs.
 
-Una sola USB para **Pioneer CDJ-2000NXS2 / CDJ-3000**, **Serato**, **VirtualDJ** y **Traktor**. Organizas tu música y tus playlists en un solo lugar y Rekordbeats prepara la USB para todos, sin copiar de más ni cambiar tus canciones.
+Una sola USB para tus equipos Pioneer DJ y para tu computador con **Serato**, **VirtualDJ** o **Traktor**. Organizas tu música y tus playlists en un solo lugar y Rekordbeats prepara la USB para todos, sin copiar de más ni cambiar tus canciones.
+
+## Funciona con
+
+**Equipos sin computador (la USB va directo al equipo)**: los Pioneer DJ que leen USB de rekordbox, como la **CDJ-2000NXS2**, **CDJ-3000**, **XDJ-RX3**, XDJ-XZ, XDJ-RX2 y XDJ-1000MK2.
+
+**Controladoras que usan computador**: conectas la misma USB al computador y abres tus listas en el programa de tu controladora. Algunos ejemplos:
+
+| Programa | Controladoras (ejemplos) |
+|---|---|
+| **VirtualDJ** | Pioneer **DDJ-400**, DDJ-FLX4, DDJ-FLX6, Numark Mixtrack Pro FX, Hercules DJControl Inpulse 300 y 500 |
+| **Serato DJ** | Pioneer DDJ-FLX4, DDJ-SB3, DDJ-REV1, XDJ-RX3, Roland DJ-202, Numark Mixtrack Platinum FX, Rane One |
+| **Traktor** | Traktor Kontrol S2, S3 y S4 MK3, Traktor Kontrol X1 y Z1 |
+
+Sirve con cualquier controladora que funcione con Serato, VirtualDJ o Traktor: las listas son las mismas en los tres.
 
 ## Descargar
 
