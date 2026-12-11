@@ -34,7 +34,7 @@ Las versiones anteriores y lo que cambió en cada una están en [Releases](https
 ### Una USB para todos los programas
 - Escribe tus playlists y carpetas en la USB como las lee la **CDJ-2000NXS2** (y la CDJ-3000).
 - **Adaptar a Serato, VirtualDJ y Traktor**: conecta la USB → *Devices* → tu USB → pestaña *General* → «Adaptar a Serato, VirtualDJ y Traktor». Las mismas listas, carpetas y orden aparecen en los tres programas, sin archivos perdidos. Después se mantiene al día sola cada vez que exportas.
-- **En Traktor**: clic derecho en *Playlists* → *Import Playlist* → carpeta `Traktor` de la USB → el archivo con el nombre de tu USB (todas las listas) o la carpeta `Listas` (una por una).
+- **En Traktor**: llegan el título, el BPM y la tonalidad de rekordbox. Clic derecho en *Playlists* → *Import Playlist* → carpeta `Traktor` de la USB → el archivo con el nombre de tu USB (todas las listas) o la carpeta `Listas` (una por una).
 
 ### Exportar sin pesar de más
 - Si una playlist o sus canciones ya están en la USB, Rekordbeats te avisa y la arma con las que ya tiene: no las vuelve a copiar ni ocupa más espacio.
@@ -46,7 +46,8 @@ Las versiones anteriores y lo que cambió en cada una están en [Releases](https
 
 ### Tu música en un disco externo
 - **Auto Relocate**: si moviste tu música a otro disco, clic derecho en la playlist → Auto Relocate, eliges el disco y vuelve a enlazar todo sin perder listas ni cues. Respeta duplicados y nombres con tildes.
-- **File → Import Folder as Playlists**: eliges una carpeta (por ejemplo 2024) y cada subcarpeta se vuelve una playlist.
+- **File → Import Folder as Playlists**: eliges una carpeta (por ejemplo 2026) y cada subcarpeta se vuelve una playlist.
+- **Carpetas nuevas**: si después agregas otra carpeta de música en tu disco (por ejemplo dentro de 2026), Rekordbeats la detecta sola y te pregunta si la agrega como playlist en su lugar. Si dices «Ahora no», no vuelve a preguntar por esa carpeta.
 
 ### Biblioteca
 - Analiza BPM, rejilla de beats y tonalidad.
