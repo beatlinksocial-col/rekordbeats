@@ -6,6 +6,15 @@
 
 Una sola USB para tus equipos Pioneer DJ y para tu computador con **Serato**, **VirtualDJ** o **Traktor**. Organizas tu música y tus playlists en un solo lugar y Rekordbeats prepara la USB para todos, sin copiar de más ni cambiar tus canciones.
 
+## Descargar
+
+| Sistema | Instalador |
+|---|---|
+| **Mac** (Apple Silicon e Intel, macOS 11 o más nuevo) | [Rekordbeats-Mac.dmg](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Mac.dmg) |
+| **Windows 11** (64 bits) | [Rekordbeats-Windows-11-64bits.exe](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Windows-11-64bits.exe) |
+
+Las versiones anteriores y lo que cambió en cada una están en [Releases](https://github.com/beatlinksocial-col/rekordbeats/releases).
+
 ## Funciona con
 
 **Equipos sin computador (la USB va directo al equipo)**: los Pioneer DJ que leen USB de rekordbox, como la **CDJ-2000NXS2**, **CDJ-3000**, **XDJ-RX3**, XDJ-XZ, XDJ-RX2 y XDJ-1000MK2.
@@ -19,15 +28,6 @@ Una sola USB para tus equipos Pioneer DJ y para tu computador con **Serato**, **
 | **Traktor** | Traktor Kontrol S2, S3 y S4 MK3, Traktor Kontrol X1 y Z1 |
 
 Sirve con cualquier controladora que funcione con Serato, VirtualDJ o Traktor: las listas son las mismas en los tres.
-
-## Descargar
-
-| Sistema | Instalador |
-|---|---|
-| **Mac** (Apple Silicon e Intel, macOS 11 o más nuevo) | [Rekordbeats-Mac.dmg](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Mac.dmg) |
-| **Windows 11** (64 bits) | [Rekordbeats-Windows-11-64bits.exe](https://github.com/beatlinksocial-col/rekordbeats/releases/latest/download/Rekordbeats-Windows-11-64bits.exe) |
-
-Las versiones anteriores y lo que cambió en cada una están en [Releases](https://github.com/beatlinksocial-col/rekordbeats/releases).
 
 ## Qué hace
 
